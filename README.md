@@ -2,7 +2,7 @@
 
 Nianzhu-1Y is a mobile AI care robot for senior living and long-term care communities. Built on Robonix, it supports scheduled indoor rounds, spoken reminders, resident check-ins and staff follow-up.
 
-![Three-quarter view of the Nianzhu-1Y care robot with a cream head, blue body and wheeled base.](images/01-nianzhu-1y-product-render.png)
+![Front view of the Nianzhu-1Y care robot with a cream head, light teal body and wheeled base.](assets/promo/01.jpg)
 
 *Product rendering.*
 
